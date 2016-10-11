@@ -1,7 +1,6 @@
-# File Structure
 This wiki page describes the file structure of this plugin, as well as the functions of each file.
 
-## `root`
+# `root`
 * `html`: contains the visible UI pages definition. More down below.
 * `images`: stores required images used in this plugin.
 * `public`: holds required library used in this plugin.
@@ -15,11 +14,11 @@ This wiki page describes the file structure of this plugin, as well as the funct
 * `package.json`: serves as documentation for what packages this plugin depends on.
 * `typings.json`: similar to `package.json` but refering to TypeScript definitions.
 
-### `html`
+## `html`
 * `editor.html`: HTML definition of video caption editor.
 * `menu.html`: HTML definition of plugin menu.
 
-### `scripts`
+## `scripts`
 * `background`: contains scripts of background actions.
     * `background.js`: background script that handles the extension button click event and also receive the message from menu window.
     * `voice_command.js`: backgroun script which is responsible for the handling of voice command.
